@@ -1,6 +1,6 @@
 # My First Project
 
-Welcme to my first project! This repositry is a place to experiment and lern.
+Welcome to my first project! This repository is a place to experiment and learn.
 
 ## Features
 
